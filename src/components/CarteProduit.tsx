@@ -13,7 +13,8 @@ export function CarteProduit({ produit, onAjouter }: CarteProduitProps) {
     <article className="carte">
       <h3>{produit.nom}</h3>
       <p className="prix">{formatPrix(produit.prix)}</p>
-           <button type="button" disabled={epuise} onClick={() => onAjouter(produit)}>
+      <button type="button" disabled={epuise} onClick={() => onAjouter(produit)}>
+        {epuise ? "Épuisé" : "Ajouter au panier"}
       </button>
     </article>
   );
