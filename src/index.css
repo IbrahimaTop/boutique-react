@@ -26,5 +26,7 @@ button:disabled { color: #999; background: #eee; cursor: not-allowed; }
 .panier li { margin-bottom: 0.6rem; font-size: 0.85rem; }
 .total { border-top: 1px solid #eee; padding-top: 0.75rem; font-size: 0.9rem; }
 
+button:not(:disabled) { color: #1a1a1a; }
+
 @media (max-width: 800px) { .page { grid-template-columns: 1fr; } }
 .panier li button { margin-left: 6px; }
